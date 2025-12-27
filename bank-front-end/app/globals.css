@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-gray-900 text-white;
+  background: linear-gradient(to bottom, #0f172a, #1e293b);
+  /* Apply animation to the body */
+  animation: futuristic-background-animation 20s infinite alternate;
+  background-size: 200% 200%; /* Ensure background is large enough for movement */
+}
+
+@keyframes futuristic-background-animation {
+  0% {
+    background-position: 0% 0%;
+  }
+  100% {
+    background-position: 100% 100%;
+  }
+}
+
+.glassmorphism {
+  background-color: rgba(255, 255, 255, 0.05); /* Slightly visible background */
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+}
+
+.neon-text-blue {
+  text-shadow: 0 0 5px #0ff, 0 0 10px #0ff, 0 0 15px #0ff;
+}
+
+.neon-box-blue {
+  box-shadow: 0 0 5px rgba(0, 255, 255, 0.7), 0 0 10px rgba(0, 255, 255, 0.7), 0 0 15px rgba(0, 255, 255, 0.7);
+}
+
+.neon-text-green {
+  text-shadow: 0 0 5px #0f0, 0 0 10px #0f0, 0 0 15px #0f0;
+}
+
+.neon-box-green {
+  box-shadow: 0 0 5px rgba(0, 255, 0, 0.7), 0 0 10px rgba(0, 255, 0, 0.7), 0 0 15px rgba(0, 255, 0, 0.7);
+}
+
+.neon-text-red {
+  text-shadow: 0 0 5px #f00, 0 0 10px #f00, 0 0 15px #f00;
+}
